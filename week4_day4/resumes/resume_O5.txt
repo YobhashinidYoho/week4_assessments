@@ -1,0 +1,9 @@
+Resume of Karthik Raja
+Page 1
+
+Role:    Backend Developer
+Skills:    Go, Docker, Kubernetes, Redis
+Experience:    8years
+
+Education: B.Tech
+Page 1 of 1

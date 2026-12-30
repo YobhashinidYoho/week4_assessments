@@ -1,0 +1,64 @@
+{
+  "type": "object",
+  "properties": {
+    "candidate_name": {
+      "type": "string",
+      "nullable": true
+    },
+    "skills": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "years_of_experience": {
+      "type": "number",
+      "nullable": true
+    },
+    "education": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "strengths": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "gaps": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "skill_evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "skill": {
+            "type": "string"
+          },
+          "quote": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "skill",
+          "quote"
+        ]
+      }
+    }
+  },
+  "required": [
+    "candidate_name",
+    "skills",
+    "years_of_experience",
+    "education",
+    "strengths",
+    "gaps",
+    "skill_evidence"
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "attempt": 1,
+    "result": "years_of_experience: Input should be less than or equal to 50",
+    "tokens_in": 35,
+    "tokens_out": 26
+  },
+  {
+    "attempt": 2,
+    "result": "success",
+    "tokens_in": 65,
+    "tokens_out": 26
+  },
+  {
+    "attempt": 1,
+    "result": "skills: List should have at least 1 item after validation, not 0",
+    "tokens_in": 15,
+    "tokens_out": 18
+  },
+  {
+    "attempt": 2,
+    "result": "skills: List should have at least 1 item after validation, not 0",
+    "tokens_in": 46,
+    "tokens_out": 18
+  },
+  {
+    "attempt": 3,
+    "result": "skills: List should have at least 1 item after validation, not 0",
+    "tokens_in": 77,
+    "tokens_out": 18
+  }
+]

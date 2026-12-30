@@ -1,0 +1,156 @@
+{
+  "resume_O1.pdf": {
+    "candidate_name": "Arun Kumar",
+    "skills": [
+      "SQL",
+      "Excel",
+      "Power BI"
+    ],
+    "years_of_experience": 3,
+    "education": [
+      "B.Tech"
+    ],
+    "strengths": [
+      "Relevant technical skills in SQL, Excel, and Power BI",
+      "Clear professional role identification"
+    ],
+    "gaps": [
+      "Detailed job history",
+      "Projects",
+      "Certification",
+      "Contact information"
+    ]
+  },
+  "resume_O2.pdf": {
+    "candidate_name": "Priya Nair",
+    "skills": [
+      "Python",
+      "Django",
+      "PostgreSQL"
+    ],
+    "years_of_experience": 5,
+    "education": [
+      "B.Tech"
+    ],
+    "strengths": [
+      "Clear role identification",
+      "Relevant technical skill set for Python development"
+    ],
+    "gaps": [
+      "Contact information",
+      "Professional work history",
+      "Project descriptions",
+      "Certifications"
+    ]
+  },
+  "resume_O3.pdf": {
+    "candidate_name": "Rahul Mehta",
+    "skills": [
+      "Java",
+      "HTML"
+    ],
+    "years_of_experience": 0,
+    "education": [
+      "B.Tech"
+    ],
+    "strengths": [
+      "Clear educational background",
+      "Relevant entry-level programming skills"
+    ],
+    "gaps": [
+      "Contact information",
+      "Internships",
+      "Projects",
+      "Certifications"
+    ]
+  },
+  "resume_O4.pdf": {
+    "candidate_name": "Divya Lakshmi",
+    "skills": [
+      "Python",
+      "TensorFlow",
+      "AWS"
+    ],
+    "years_of_experience": 4,
+    "education": [
+      "B.Tech"
+    ],
+    "strengths": [
+      "Clear role identification",
+      "Strong technical stack for machine learning"
+    ],
+    "gaps": [
+      "Contact information",
+      "Detailed work history",
+      "Projects",
+      "Certifications"
+    ]
+  },
+  "resume_O5.txt": {
+    "candidate_name": "Karthik Raja",
+    "skills": [
+      "Go",
+      "Docker",
+      "Kubernetes",
+      "Redis"
+    ],
+    "years_of_experience": 8,
+    "education": [
+      "B.Tech"
+    ],
+    "strengths": [
+      "Extensive experience in backend development",
+      "Proficiency in modern containerization and orchestration tools"
+    ],
+    "gaps": [
+      "Contact information",
+      "Professional employment history",
+      "Project portfolio",
+      "Certifications"
+    ]
+  },
+  "resume_O6.txt": {
+    "candidate_name": "Sneha Rao",
+    "skills": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "years_of_experience": 2,
+    "education": [
+      "B.Tech"
+    ],
+    "strengths": [
+      "Clear role definition",
+      "Foundational web development skill set"
+    ],
+    "gaps": [
+      "Contact information",
+      "Detailed job history",
+      "Portfolio",
+      "Certifications"
+    ]
+  },
+  "resume_O7.txt": {
+    "candidate_name": "Vikram Singh",
+    "skills": [
+      "Linux",
+      "Docker",
+      "Jenkins"
+    ],
+    "years_of_experience": 6,
+    "education": [
+      "B.Tech"
+    ],
+    "strengths": [
+      "Clear professional role identification",
+      "Core DevOps technical proficiency"
+    ],
+    "gaps": [
+      "Contact information",
+      "Detailed work history",
+      "Projects",
+      "Certifications"
+    ]
+  }
+}
