@@ -1,0 +1,12 @@
+Job: Python Developer
+Required skills: Python, Django, SQL, Git
+Minimum experience: 3 years
+
+Candidates:
+{"candidate_name": "Arun Kumar", "skills": ["SQL", "Excel", "Power BI"], "years_of_experience": 3, "education": ["B.Tech"]}
+{"candidate_name": "Priya Nair", "skills": ["Python", "Django", "PostgreSQL"], "years_of_experience": 5, "education": ["B.Tech"]}
+{"candidate_name": "Rahul Mehta", "skills": ["Java", "HTML"], "years_of_experience": 0, "education": ["B.Tech"]}
+{"candidate_name": "Divya Lakshmi", "skills": ["Python", "TensorFlow", "AWS"], "years_of_experience": 4, "education": ["B.Tech"]}
+{"candidate_name": "Karthik Raja", "skills": ["Go", "Docker", "Kubernetes", "Redis"], "years_of_experience": 8, "education": ["B.Tech"]}
+{"candidate_name": "Sneha Rao", "skills": ["HTML", "CSS", "JavaScript"], "years_of_experience": 2, "education": ["B.Tech"]}
+{"candidate_name": "Vikram Singh", "skills": ["Linux", "Docker", "Jenkins"], "years_of_experience": 6, "education": ["B.Tech"]}
